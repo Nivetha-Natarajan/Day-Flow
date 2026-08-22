@@ -1,4 +1,4 @@
-package com.dayflow.authservice.model;
+package com.dayflow.auth_service.model;
 
 import jakarta.persistence.*;
 

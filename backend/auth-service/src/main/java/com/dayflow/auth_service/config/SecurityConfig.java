@@ -1,4 +1,4 @@
-package com.dayflow.authservice.config;
+package com.dayflow.auth_service.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

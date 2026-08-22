@@ -1,13 +1,14 @@
-package com.dayflow.employeeservice.model;
+package com.dayflow.employee_service.model;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
+import jakarta.persistence.*;
 
-@Document(collection = "employees")
+@Entity
+@Table(name = "employees")
 public class Employee {
     @Id
     private String id;
     private String name;
+    @Column(unique = true)
     private String email;
     private String role;
     private String department;
@@ -20,11 +21,11 @@ public class Employee {
     private double basicSalary;
     private double allowances;
     private double deductions;
+    @Column(columnDefinition = "LONGTEXT")
     private String profilePic;
 
     public Employee() {}
 
-    // Getters and Setters
     public String getId() { return id; }
     public void setId(String id) { this.id = id; }
     public String getName() { return name; }

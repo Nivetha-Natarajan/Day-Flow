@@ -1,6 +1,6 @@
-package com.dayflow.authservice.repository;
+package com.dayflow.auth_service.repository;
 
-import com.dayflow.authservice.model.User;
+import com.dayflow.auth_service.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 
