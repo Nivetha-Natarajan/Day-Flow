@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-200;
+  }
+}
+
+/* Light Mode Card & UI Polish */
+.bg-white {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+}
+
+/* Global Dark Mode Overrides */
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.dark .bg-white {
+  @apply bg-gray-800 !important;
+}
+
+.dark .bg-gray-50,
+.dark .bg-slate-50 {
+  @apply bg-gray-900 !important;
+}
+
+.dark .bg-gray-100,
+.dark .bg-slate-100 {
+  @apply bg-gray-700 !important;
+}
+
+.dark .bg-gray-200,
+.dark .bg-slate-200 {
+  @apply bg-gray-600 !important;
+}
+
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-slate-900,
+.dark .text-slate-800 {
+  @apply text-gray-100 !important;
+}
+
+.dark .text-gray-700,
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-slate-700,
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  @apply text-gray-300 !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-slate-200\/80 {
+  @apply border-gray-700 !important;
+}
+
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  @apply border-gray-700 !important;
+}
+
+.dark input, 
+.dark select, 
+.dark textarea {
+  @apply bg-gray-800 border-gray-600 text-white !important;
+}
+
+/* Ensure Primary colors still pop in dark mode */
+.dark .text-primary-600,
+.dark .text-primary-700 {
+  @apply text-primary-400 !important;
+}
+
+.dark .bg-primary-50,
+.dark .bg-primary-100 {
+  @apply bg-primary-900 bg-opacity-30 !important;
+}
+
+/* Fix Hover states in Dark Mode */
+.dark .hover\:bg-gray-50:hover,
+.dark tr.hover\:bg-gray-50:hover,
+.dark .hover\:bg-gray-100:hover,
+.dark .hover\:bg-gray-200:hover {
+  background-color: #1e293b !important; /* Slate-800 subtle hover */
+  color: #f8fafc !important;
+}
+
+.dark tr:hover td {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+
+.dark tr:hover td p,
+.dark tr:hover td span {
+  color: #f8fafc !important;
+}
