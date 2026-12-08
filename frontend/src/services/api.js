@@ -1,5 +1,5 @@
-const AUTH_URL = 'http://localhost:8081/api/auth';
-const EMP_URL = 'http://localhost:8082/api';
+const AUTH_URL = import.meta.env.VITE_AUTH_URL || 'http://localhost:8081/api/auth';
+const EMP_URL = import.meta.env.VITE_EMP_URL || 'http://localhost:8082/api';
 
 // ============================================================
 // AUTH SERVICE (MySQL - port 8081)
